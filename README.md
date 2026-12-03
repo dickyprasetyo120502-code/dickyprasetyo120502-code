@@ -101,7 +101,7 @@ A digital village service portal designed to improve access to village informati
 
 <p align="center">
   <a href="https://desa-kedung-jaya.vercel.app/">
-    <img src="./assets/desa.png" width="100%" alt="Desa Kedung Jaya Website"/>
+    <img src="./desa.png" width="100%" alt="Desa Kedung Jaya Website"/>
   </a>
 </p>
 
@@ -124,7 +124,7 @@ A digital memory gallery platform that allows users to create memory pages, gene
 
 <p align="center">
   <a href="https://kenangan-qr.vercel.app/">
-    <img src="./assets/kenangan-qr.png" width="100%" alt="KenanganQR Website"/>
+    <img src="./kenangan-qr.png" width="100%" alt="KenanganQR Website"/>
   </a>
 </p>
 
