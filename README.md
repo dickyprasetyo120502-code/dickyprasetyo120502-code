@@ -78,7 +78,7 @@ A digital cashier and business management application for coffee shop operations
 
 <p align="center">
   <a href="https://bersua-pos.vercel.app/">
-    <img src="./assets/bersua.png" width="100%" alt="Bersua Coffee POS Website"/>
+    <img src="./bersua.png" width="100%" alt="Bersua Coffee POS Website"/>
   </a>
 </p>
 
